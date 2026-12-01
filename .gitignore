@@ -36,7 +36,10 @@ yarn-error.log*
 /.sites-runtime/
 
 # Workspace scaffolding and publication archives
-/.agents/
+/.agents/*
+!/.agents/skills/
+/.agents/skills/*
+!/.agents/skills/unslop-anything/
 /.codex/
 /outputs/
 /work/
