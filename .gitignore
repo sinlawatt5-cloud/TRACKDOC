@@ -40,6 +40,8 @@ yarn-error.log*
 !/.agents/skills/
 /.agents/skills/*
 !/.agents/skills/unslop-anything/
+!/.agents/skills/web-perf/
+!/.agents/skills/web-perf/**
 /.codex/
 /outputs/
 /work/
